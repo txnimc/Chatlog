@@ -1,0 +1,40 @@
+# Chatlog: longer chat history, kept on disconnect, saved to disk, session separator.
+hud on
+cmd time set 6000
+cmd weather clear
+[>=1.21.11] cmd gamerule advance_time false
+[<1.21.11] cmd gamerule doDaylightCycle false
+cmd tp @a 0.5 -60 0.5 -90 0
+wait 40
+
+java mod_loaded
+java chat_fill 250
+wait 2
+java chat_more_than 200
+
+press chat
+wait 5
+shot chat_open
+close
+wait 2
+
+# What leaving a world does to the chat.
+java chat_disconnect
+wait 3
+java chat_more_than 200
+java chat_separator
+java chat_saved
+java chat_read_back
+shot after_disconnect
+press chat
+wait 5
+shot after_disconnect_open
+close
+wait 2
+
+# F3+D still clears the chat.
+java chat_clear_still_works
+wait 2
+java chat_empty
+
+logged director_ran /\[playtest\] finished/

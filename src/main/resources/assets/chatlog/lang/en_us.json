@@ -1,3 +1,5 @@
 {
-  "chatlog.name": "Chatlog"
+  "chatlog.name": "Chatlog",
+  "chatlog.separator": "─────── %s · %s ───────",
+  "chatlog.separator.multiplayer": "Multiplayer"
 }

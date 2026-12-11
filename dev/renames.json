@@ -1,1 +1,4 @@
-[]
+[
+  {"from": "net.minecraft.client.multiplayer.chat.GuiMessage;", "to": "net.minecraft.client.GuiMessage;", "when": "<26.1"},
+  {"from": "mc.gui.hud.getGuiTicks()", "to": "mc.gui.getGuiTicks()", "when": "<26.3"}
+]

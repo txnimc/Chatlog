@@ -2,4 +2,7 @@
 
 ## 0.1.0
 
-- First version.
+- Keep up to 2000 chat messages and 500 sent messages (configurable, vanilla keeps 100)
+- Keep the chat and sent messages when leaving a world or server
+- Save the chat to disk so it is still there after a restart
+- A separator line with the world or server name and time where each session starts
