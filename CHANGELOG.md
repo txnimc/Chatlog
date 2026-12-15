@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- The session divider no longer pops up in chat when joining, it only shows when scrolling back
+
 ## 1.0.0
 
 - Keep up to 2000 chat messages and 500 sent messages (configurable, vanilla keeps 100)

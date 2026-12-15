@@ -14,7 +14,8 @@ public class CClient extends ConfigBase {
         "Also save the chat to chatlog/history.json in the game folder, so it is still there after a restart.",
         "Needs Keep On Disconnect.");
     public final ConfigBool sessionSeparator = b(true, "Session Separator",
-        "Add a line with the world or server name and the time when you join, between older chat and the new session.");
+        "Mark where each session starts in the chat history with a line naming the world or server and the time.",
+        "It is added quietly: it only shows when you open the chat and scroll back, never as a new message.");
 
     @Override
     public String getName() {

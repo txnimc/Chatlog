@@ -64,7 +64,8 @@ public final class Checks implements CheckSet {
             return ol1v3.comparator.api.Checks.result(messages > 100 && newest, "read back " + messages);
         });
         ol1v3.comparator.api.Checks.register("chat_separator", () -> ol1v3.comparator.api.Checks.result(
-            ChatHistory.separators == separatorsBefore + 1, "separators " + ChatHistory.separators));
+            ChatHistory.separators == separatorsBefore + 1 && ChatHistory.lastSeparatorTime == ChatHistory.OLD,
+            "separators " + ChatHistory.separators + ", added at tick " + ChatHistory.lastSeparatorTime));
         // F3+D still clears.
         ol1v3.comparator.api.Checks.register("chat_clear_still_works", () -> {
             chat().clearMessages(false);

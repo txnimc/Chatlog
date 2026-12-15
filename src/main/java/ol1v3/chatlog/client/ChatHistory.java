@@ -48,6 +48,7 @@ public final class ChatHistory {
     public static int restores;
     public static int saves;
     public static int separators;
+    public static int lastSeparatorTime = Integer.MAX_VALUE;
     public static int messageCount;
     public static int sentCount;
 
@@ -135,8 +136,9 @@ public final class ChatHistory {
             separatorPending = false;
             if (previousCount > 0 && separator()) {
                 int at = Math.max(0, Math.min(messages.size(), messages.size() - previousCount));
-                messages.add(at, ChatMessages.create(mc.gui.hud.getGuiTicks(), separatorText(mc), true));
+                messages.add(at, ChatMessages.create(OLD, separatorText(mc), true));
                 separators++;
+                lastSeparatorTime = OLD;
                 chat.rescaleChat();
             }
             previousCount = 0;
