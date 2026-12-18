@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Updated to 26.4.1
+
 ## 1.0.1
 
 - The session divider no longer pops up in chat when joining, it only shows when scrolling back
